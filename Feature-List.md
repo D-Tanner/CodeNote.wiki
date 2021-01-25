@@ -8,7 +8,7 @@
 ***
 
 ***Core Functionality***
-* Create notebooks
+
 * Create notes with rich text editing and picture saving
 * Edit or Delete notes
 * Make notes private or public
@@ -21,4 +21,5 @@
 ***Bonus Features***
 
 * Bonus: Tags
+* Bonus: Create notebooks
 
