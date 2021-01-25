@@ -25,3 +25,17 @@
 
 - userId references Users table
 - Notes belongsTo Users association
+- Notes hasMany Images association
+
+# Images
+|column name | data type | details|
+|-------------|-----------|-------|
+| id | integer | not null, primary key | 
+| url | string |  | 
+| content | text |  |
+| noteId | integer | not null, foreign key |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null|
+
+- noteId references Notes table
+- Image belongsTo Notes association
