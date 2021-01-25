@@ -6,7 +6,7 @@
 | email | string | not null, unique |
 | hashedPassword | string | not null |
 | createdAt | datetime | not null |
-| updated | datetime | not null|
+| updatedAt | datetime | not null|
 
 - Users hasMany Notes association
 
@@ -21,7 +21,7 @@
 | isBookmarked | boolean | not null|
 | isPublic | boolean | not null |
 | createdAt | datetime | not null |
-| updated | datetime | not null|
+| updatedAt | datetime | not null|
 
 - userId references Users table
 - Notes belongsTo Users association
