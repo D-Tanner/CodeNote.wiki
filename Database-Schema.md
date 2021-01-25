@@ -18,8 +18,8 @@
 | title | string |  | 
 | content | text |  |
 | userId | integer | not null, foreign key |
-| isBookmarked | integer | not null, foreign key |
-| isPublic | integer | not null, foreign key |
+| isBookmarked | boolean | not null|
+| isPublic | boolean | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
 
