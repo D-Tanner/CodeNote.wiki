@@ -1,6 +1,6 @@
 Welcome to the CodeNote wiki!
 
-## [Features List](https://github.com/D-Tanner/DinoFlow/wiki/Feature-List)
+## [Features List](https://github.com/D-Tanner/CodeNote/wiki/Feature-List)
 
 ## Intro <a name="intro"></a>
 ### Clone foundation
