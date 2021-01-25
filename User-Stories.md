@@ -97,28 +97,80 @@
 3. Given that I am a logged out user
     - Then I will not be able to see the logout button, rather I would see the login or signup button.
 
-# Create a Notebook
+# Create a Note
 
-##### As a logged-in user, I want to be able to create a notebook
+##### As a logged-in user, I want to be able to create a note
 
 ### Questions
 
--   Where will a logged in user be able to ask a question?
-    -   Logged in user will see a button `answer a question` near the question
--   When asking a question, will the user be on another page?
-    -   User will be redirected to `/ask-question/` 
+-   Where will a logged in user be able to create a new note?
+    -   Logged in user will see a button `new note` near profile information
+-   When creating a new note, where can the user edit a new note?
+    -   User see new text editor on the right of the screen 
 -   Are there required fields for a question?
-    -   User cannot have empty input for a question
--   When the user submits a question, where are they redirected?
-    -   User will be redirected to the `/` route
+    -   There are no required fields
+-   What if the user want to delete a note?
+    -   User will see a delete button when selecting the note
 
 ### Acceptance Criteria
 
 1. Given that I'm a logged in user
-    - Then I will be able to see and click on `Ask a Question` button
-2. When I clicked on `Ask a Question`
-    - Then I will be redirected to `/ask-question` route
-3. When I submit a question
-    - Then I will redirected to `/` route and will be able to see the new question in my feed
-4. When I want to submit a question but my input is empty
-    - Then I will be prompted with `Please fill out the title and field`
+    - Then I will be able to see and click on `New Note` button
+2. When I clicked on `New Note`
+    - Then I will see a new note in my feed untitled
+3. When I edit a new note
+    - The new note will be autosaved in the notes feed, and the updated at information will be updated
+4. When I delete a note
+    - The note will be deleted 
+
+# Bookmark a note
+
+##### As a logged-in user, I want to be able to save my favorite notes
+
+### Questions
+
+-   Where will a logged in user be able to see their favorite notes?
+    -   Logged in user will see a button `Bookmarks` near profile information
+-   When selecting a favorite note, will the user be able to edit the information?
+    -   User can only edit the notes they create. 
+-   What if the user want to delete a favorite note?
+    -   Users can undo the bookmark.
+
+### Acceptance Criteria
+
+1. Given that I'm a logged in user
+    - Then I will be able to see and click on `Bookmark` button
+2. When I clicked on `Bookmark`
+    - Then I will my feed of bookmarked notes
+3. When I bookmark a new note
+    - The note will be saved in my bookmark feed
+4. When I delete a note in bookmarks
+    - The note will be no longer be in the feed
+
+# Make a note private or public
+
+##### As a logged-in user, I want to be able to set my notes to either private or public
+
+### Questions
+
+-   Where will a logged in user be able to set the status of their notes?
+    -   Logged in user will see a toggled private and public key at the top of the text editor
+-   When a note is public, can other users see it?
+    -   Users can see public notes in the global tab. 
+-   What if the user wants to make a note private?
+    -   Toggling the note from private to public will remove the not from global feed.
+-   What if the user wants to copy a note from the feed to edit?
+    -   There will be a make a copy button, and user will see the new note in their notes feed
+
+### Acceptance Criteria
+
+1. Given that I'm a logged in user
+    - Then I will be able to see and click on `global` tab in the nav bar near my profile information
+2. When I clicked on `Global`
+    - Then I will my feed of global notes by other users, including my own
+3. When I make a new note and toggle it to public
+    - The note will saved in both my notes and the global notes. 
+4. When I delete a public note
+    - The note will be no longer be in the feed
+5. When I make a copy of someone's note
+    - The copy will be in my feed
